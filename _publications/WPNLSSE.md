@@ -1,6 +1,6 @@
 ---
-title: "The Mortensen observer on the space of probability measures"
+title: "Global Energy Solutions for Normalized Linear Stochastic Schrödinger Equations"
 category: preprints
-date: 2026-06-22
-paperurl: 'https://hal.science/hal-05664641v1/document'
+date: 2026-09-30
+paperurl: 'https://hal.science/hal-05769240'
 ---
