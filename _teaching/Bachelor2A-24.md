@@ -3,6 +3,7 @@ title: "Teaching assistant in Series of Functions, Differential Equations at Éc
 collection: teaching
 type: 'Undergraduate course'
 date: 2024-01-01
+end_date: 2027-06-30
 venue: "École polytechnique"
 location: "Palaiseau, France"
 ---
