@@ -26,7 +26,7 @@
       </div>
     {% endif %}
 
-    <h2 class="archive__item-title">
+    <h2 class="archive__item-title{% if post.collection == 'teaching' %} teaching-title{% endif %}">
       {{ post.title }}
     </h2>
     
